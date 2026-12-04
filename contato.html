@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - SkillMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos página Contato */
+        .contato-wrapper {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        .info-equipe, .form-contato {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .info-equipe h1, .form-contato h2 {
+            color: var(--cor-principal);
+            margin-bottom: 15px;
+        }
+        .info-equipe p {
+            color: var(--cor-texto);
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .dados-lista {
+            list-style: none;
+            margin-top: 20px;
+        }
+        .dados-lista li {
+            margin-bottom: 12px;
+            color: var(--cor-texto);
+        }
+        .campo-grupo {
+            margin-bottom: 18px;
+        }
+        .campo-grupo label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: var(--cor-texto);
+        }
+        .campo-grupo input,
+        .campo-grupo textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .campo-grupo input:focus,
+        .campo-grupo textarea:focus {
+            border-color: var(--cor-principal);
+        }
+        .btn-enviar {
+            width: 100%;
+            background-color: var(--cor-principal);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        .btn-enviar:hover {
+            background-color: var(--cor-secundaria);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CABEÇALHO PADRAO -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+    <img src="images/logo.png" alt="Logo SkillMatch">
+    <span>SkillMatch</span>
+</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="como-funciona.html">Como Funciona</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="cadastro.php">Cadastro</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main>
+        <div class="contato-wrapper">
+            <!-- Coluna da Esquerda: Apresentação da Equipe -->
+            <div class="info-equipe">
+                <h1>Fale Conosco</h1>
+                <p>Tem alguma dúvida sobre o projeto SkillMatch, sugestão de melhoria ou quer saber mais sobre o desenvolvimento da plataforma?</p>
+                <p>Preencha o formulário ao lado e nossa equipe responderá o mais breve possível.</p>
+                
+                <ul class="dados-lista">
+                    <li><strong>Projeto:</strong> SkillMatch — Plataforma Colaborativa</li>
+                    <li><strong>E-mail de Contato:</strong> contato@skillmatch.com.br</li>
+                    <li><strong>Telefone:</strong> (00) 0000-0000</li>
+                </ul>
+            </div>
+
+            <!-- Coluna da Direita: Formulário  -->
+            <div class="form-contato">
+                <h2>Envie uma Mensagem</h2>
+                <form id="formContato" action="#" method="POST">
+                    <div class="campo-grupo">
+                        <label for="nomeContato">Nome</label>
+                        <input type="text" id="nomeContato" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="emailContato">E-mail</label>
+                        <input type="email" id="emailContato" name="email" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" name="assunto" placeholder="Sobre o que deseja falar?" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+
+</body>
+<!-- RODAPÉ PADRÃO -->
+    <footer>
+        <p><strong>SkillMatch</strong> — Conecte habilidades. Compartilhe conhecimento.</p>
+        <p>Projeto de extensão de Análise e Desenvolvimento de Sistemas (ADS) - 2026</p>
+    </footer>
+</html>

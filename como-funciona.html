@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Funciona - SkillMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilo da pagina */
+        .container-passos{
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .como-funciona h1{
+            font-size: 2.2rem;
+            color: var(--cor-principal);
+            margin-bottom: 10px;
+        }
+        .subtitulo{
+            font-size: 1.1rem;
+            color: #64748b;
+            margin-bottom: 40px;
+        }
+        .cards-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .card{
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .card:hover{
+            transform: translateY(-5px);
+        }
+        .card h3{
+            color: var(--cor-principal);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        .card p{
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- cabecalho padrao -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+    <img src="images/logo.png" alt="Logo SkillMatch">
+    <span>SkillMatch</span>
+</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="como-funciona.html" class="active">Como Funciona</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="cadastro.php">Cadastro</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <main class="container-passos">
+        <h1>Como Funciona o SkillMatch</h1>
+        <p class="subtitulo">Descubra como você pode se conectar, aprender e compartilhar conhecimentos na nossa plataforma.</p>
+
+        <div class="cards-grid">
+        
+            <div class="card">
+                <h3>1. Exploração</h3>
+                <p>Navegue pelos perfis de outros usuários, descubra quem tem habilidades que você deseja aprender.</p>
+            </div>
+            <div class="card">
+                <h3>2. Conexão</h3>
+                <p>Entre em contato com outros usuários para trocar conhecimentos e habilidades de forma colaborativa.</p>
+            </div>
+            <div class="card">
+                <h3>3. Aprendizado</h3>
+                <p>Participe de sessões de aprendizado, compartilhe suas experiências e cresça junto com a comunidade.</p>
+            </div>
+        </div>
+    </main>
+</body>
+<!-- RODAPÉ PADRÃO -->
+    <footer>
+        <p><strong>SkillMatch</strong> — Conecte habilidades. Compartilhe conhecimento.</p>
+        <p>Projeto de extensão de Análise e Desenvolvimento de Sistemas (ADS) - 2026</p>
+    </footer>
+</html>
